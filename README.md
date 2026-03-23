@@ -28,7 +28,7 @@
 
 ```toml
 [dependencies]
-gmsm = "0.1.0"
+gmrusm = "0.1.0"
 ```
 
 ## 快速开始
