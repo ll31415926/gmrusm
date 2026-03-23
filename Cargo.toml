@@ -1,0 +1,28 @@
+[package]
+name = "gmrusm"
+version = "0.1.0"
+edition = "2024"
+authors = ["GM Rust Team"]
+description = "A comprehensive Rust library for Chinese National Secret algorithms (GM algorithms)"
+license = "MIT"
+repository = "https://github.com/ll31415926/gmrusm"
+keywords = ["cryptography", "sm2", "sm3", "sm4", "sm9", "zuc"]
+categories = ["cryptography", "security"]
+
+[dependencies]
+digest = "0.10"
+cipher = "0.4"
+aead = { version = "0.5", features = ["alloc"] }
+num-bigint = { version = "0.4", features = ["rand"] }
+num-traits = "0.2"
+num-integer = "0.1"
+lazy_static = "1.4"
+der = "0.7"
+const-oid = "0.9"
+spki = "0.7"
+pkcs8 = "0.10"
+zeroize = { version = "1.7", features = ["derive"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+subtle = "2.5"
+hex = "0.4"
+base64 = "0.21"
